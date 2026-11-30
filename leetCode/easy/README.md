@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 42 | 42 | 0 | 0 |
+| 43 | 43 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 39 days | 42 |
+| 3 days | 39 days | 43 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-13 | 1 |
 | 2026-11-14 | 1 |
 | 2026-11-15 | 1 |
 | 2026-11-16 | 1 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-11-24 | 1 |
 | 2026-11-28 | 1 |
 | 2026-11-29 | 1 |
+| 2026-11-30 | 1 |
 
 ## Top Tags
 
@@ -38,10 +38,10 @@ Contains topicwise list of solved problems.
 | Two Pointers | 6 | 14% |
 | Linked List | 5 | 12% |
 | String | 5 | 12% |
-| Binary Tree | 4 | 10% |
-| Breadth-First Search | 4 | 10% |
-| Depth-First Search | 4 | 10% |
-| Tree | 4 | 10% |
+| Binary Tree | 4 | 9% |
+| Breadth-First Search | 4 | 9% |
+| Depth-First Search | 4 | 9% |
+| Tree | 4 | 9% |
 | Dynamic Programming | 3 | 7% |
 | Hash Table | 3 | 7% |
 
@@ -52,7 +52,7 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 7 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 4 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 4 |
 | [Counting](Topics/counting/) | 1 |
