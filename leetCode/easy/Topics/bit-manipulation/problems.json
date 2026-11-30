@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-28T10:06:41.683Z",
+  "updatedAt": "2026-11-30T08:59:24.557Z",
   "problems": [
     {
       "frontendId": "136",
@@ -24,6 +24,26 @@
           "path": "leetCode/easy/0136-single-number/0136-single-number.js",
           "sha": "bb3caed3deed155c6d69c78f4f8cfb17400679eb",
           "lastSyncedAt": "2026-11-28T10:06:41.683Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "476",
+      "title": "Number Complement",
+      "slug": "number-complement",
+      "problemName": "0476-number-complement",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-complement/",
+      "folderPath": "leetCode/easy/0476-number-complement/",
+      "readmePath": "leetCode/easy/0476-number-complement/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0476-number-complement.js",
+          "path": "leetCode/easy/0476-number-complement/0476-number-complement.js",
+          "sha": "aca1734c8b2bf54e08ea9a69a5ba1e89910e723c",
+          "lastSyncedAt": "2026-11-30T08:59:24.557Z"
         }
       ]
     }
