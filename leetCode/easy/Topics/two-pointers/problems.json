@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-24T09:24:27.967Z",
+  "updatedAt": "2026-12-01T09:47:40.380Z",
   "problems": [
     {
       "frontendId": "125",
@@ -104,6 +104,26 @@
           "path": "leetCode/easy/0344-reverse-string/0344-reverse-string.js",
           "sha": "5584e7154cf85dbaeab695e7430a5aa00eb6a810",
           "lastSyncedAt": "2026-11-24T09:24:27.967Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "557",
+      "title": "Reverse Words in a String III",
+      "slug": "reverse-words-in-a-string-iii",
+      "problemName": "0557-reverse-words-in-a-string-iii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string-iii/",
+      "folderPath": "leetCode/easy/0557-reverse-words-in-a-string-iii/",
+      "readmePath": "leetCode/easy/0557-reverse-words-in-a-string-iii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0557-reverse-words-in-a-string-iii.js",
+          "path": "leetCode/easy/0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.js",
+          "sha": "ecb4709de1f1317b3a36e33eaf7b200d91ccd1c0",
+          "lastSyncedAt": "2026-12-01T09:47:40.380Z"
         }
       ]
     },
