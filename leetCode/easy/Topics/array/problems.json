@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T10:06:41.683Z",
+  "updatedAt": "2026-12-02T09:39:56.170Z",
   "problems": [
+    {
+      "frontendId": "26",
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "problemName": "0026-remove-duplicates-from-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+      "folderPath": "leetCode/easy/0026-remove-duplicates-from-sorted-array/",
+      "readmePath": "leetCode/easy/0026-remove-duplicates-from-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0026-remove-duplicates-from-sorted-array.js",
+          "path": "leetCode/easy/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.js",
+          "sha": "9813bdcade5187ec026b54b003f02b402dd8ebec",
+          "lastSyncedAt": "2026-12-02T09:39:56.170Z"
+        }
+      ]
+    },
     {
       "frontendId": "35",
       "title": "Search Insert Position",
