@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T09:47:40.380Z",
+  "updatedAt": "2026-12-03T07:49:13.962Z",
   "problems": [
     {
       "frontendId": "20",
@@ -24,6 +24,26 @@
           "path": "leetCode/easy/0020-valid-parentheses/0020-valid-parentheses.js",
           "sha": "0f2cd550136cb032c329aab6947d3f05de3f9964",
           "lastSyncedAt": "2026-10-24T12:16:34.354Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "problemName": "0067-add-binary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+      "folderPath": "leetCode/easy/0067-add-binary/",
+      "readmePath": "leetCode/easy/0067-add-binary/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0067-add-binary.js",
+          "path": "leetCode/easy/0067-add-binary/0067-add-binary.js",
+          "sha": "29cda3e6234a345e3d0299ce16fc573a7b81909f",
+          "lastSyncedAt": "2026-12-03T07:49:13.962Z"
         }
       ]
     },
