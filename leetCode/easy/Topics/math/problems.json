@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-10-30T10:36:10.456Z",
+  "updatedAt": "2026-12-03T07:49:13.962Z",
   "problems": [
+    {
+      "frontendId": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "problemName": "0067-add-binary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+      "folderPath": "leetCode/easy/0067-add-binary/",
+      "readmePath": "leetCode/easy/0067-add-binary/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0067-add-binary.js",
+          "path": "leetCode/easy/0067-add-binary/0067-add-binary.js",
+          "sha": "29cda3e6234a345e3d0299ce16fc573a7b81909f",
+          "lastSyncedAt": "2026-12-03T07:49:13.962Z"
+        }
+      ]
+    },
     {
       "frontendId": "70",
       "title": "Climbing Stairs",
