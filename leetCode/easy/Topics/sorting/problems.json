@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-10-18T04:10:08.519Z",
+  "updatedAt": "2026-12-04T08:37:39.479Z",
   "problems": [
+    {
+      "frontendId": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "problemName": "0088-merge-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+      "folderPath": "leetCode/easy/0088-merge-sorted-array/",
+      "readmePath": "leetCode/easy/0088-merge-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0088-merge-sorted-array.js",
+          "path": "leetCode/easy/0088-merge-sorted-array/0088-merge-sorted-array.js",
+          "sha": "7b8c4d0512c272be9807dab6b558a6a4257e203d",
+          "lastSyncedAt": "2026-12-04T08:37:39.479Z"
+        }
+      ]
+    },
     {
       "frontendId": "242",
       "title": "Valid Anagram",
