@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-02T09:39:56.170Z",
+  "updatedAt": "2026-12-04T08:37:39.479Z",
   "problems": [
     {
       "frontendId": "26",
@@ -24,6 +24,26 @@
           "path": "leetCode/easy/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.js",
           "sha": "9813bdcade5187ec026b54b003f02b402dd8ebec",
           "lastSyncedAt": "2026-12-02T09:39:56.170Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "problemName": "0088-merge-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+      "folderPath": "leetCode/easy/0088-merge-sorted-array/",
+      "readmePath": "leetCode/easy/0088-merge-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0088-merge-sorted-array.js",
+          "path": "leetCode/easy/0088-merge-sorted-array/0088-merge-sorted-array.js",
+          "sha": "7b8c4d0512c272be9807dab6b558a6a4257e203d",
+          "lastSyncedAt": "2026-12-04T08:37:39.479Z"
         }
       ]
     },
