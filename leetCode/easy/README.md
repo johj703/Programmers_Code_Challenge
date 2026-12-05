@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 47 | 46 | 1 | 0 |
+| 48 | 47 | 1 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 7 days | 39 days | 47 |
+| 8 days | 39 days | 48 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-18 | 1 |
 | 2026-11-19 | 1 |
 | 2026-11-20 | 1 |
 | 2026-11-21 | 1 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-02 | 1 |
 | 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
+| 2026-12-05 | 1 |
 
 ## Top Tags
 
@@ -36,12 +36,12 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Two Pointers | 9 | 19% |
 | Array | 8 | 17% |
-| String | 7 | 15% |
-| Linked List | 5 | 11% |
-| Binary Tree | 4 | 9% |
-| Breadth-First Search | 4 | 9% |
-| Depth-First Search | 4 | 9% |
-| Tree | 4 | 9% |
+| String | 8 | 17% |
+| Linked List | 5 | 10% |
+| Binary Tree | 4 | 8% |
+| Breadth-First Search | 4 | 8% |
+| Depth-First Search | 4 | 8% |
+| Tree | 4 | 8% |
 | Bit Manipulation | 3 | 6% |
 | Dynamic Programming | 3 | 6% |
 
@@ -61,13 +61,13 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Hash Table](Topics/hash-table/) | 4 |
 | [Linked List](Topics/linked-list/) | 5 |
-| [Math](Topics/math/) | 2 |
+| [Math](Topics/math/) | 3 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Recursion](Topics/recursion/) | 3 |
-| [Simulation](Topics/simulation/) | 1 |
+| [Simulation](Topics/simulation/) | 2 |
 | [Sorting](Topics/sorting/) | 2 |
 | [Stack](Topics/stack/) | 2 |
-| [String](Topics/string/) | 7 |
+| [String](Topics/string/) | 8 |
 | [Tree](Topics/tree/) | 4 |
 | [Two Pointers](Topics/two-pointers/) | 9 |
 <!---LeetHub Summary End-->
