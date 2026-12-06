@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T08:37:39.479Z",
+  "updatedAt": "2026-12-06T02:51:47.436Z",
   "problems": [
     {
       "frontendId": "26",
@@ -144,6 +144,26 @@
           "path": "leetCode/easy/0283-move-zeroes/0283-move-zeroes.js",
           "sha": "dd413525b53e5186878b5de44a747ee6016ce3c6",
           "lastSyncedAt": "2026-11-05T10:30:56.396Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "303",
+      "title": "Range Sum Query - Immutable",
+      "slug": "range-sum-query-immutable",
+      "problemName": "0303-range-sum-query-immutable",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/range-sum-query-immutable/",
+      "folderPath": "leetCode/easy/0303-range-sum-query-immutable/",
+      "readmePath": "leetCode/easy/0303-range-sum-query-immutable/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0303-range-sum-query-immutable.js",
+          "path": "leetCode/easy/0303-range-sum-query-immutable/0303-range-sum-query-immutable.js",
+          "sha": "3f7168bf349da29569b033898ff2e330609a07d0",
+          "lastSyncedAt": "2026-12-06T02:51:47.436Z"
         }
       ]
     },
