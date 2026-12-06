@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 48 | 47 | 1 | 0 |
+| 49 | 48 | 1 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 8 days | 39 days | 48 |
+| 9 days | 39 days | 49 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-19 | 1 |
 | 2026-11-20 | 1 |
 | 2026-11-21 | 1 |
 | 2026-11-22 | 1 |
@@ -29,14 +28,15 @@ Contains topicwise list of solved problems.
 | 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
+| 2026-12-06 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Two Pointers | 9 | 19% |
-| Array | 8 | 17% |
-| String | 8 | 17% |
+| Array | 9 | 18% |
+| Two Pointers | 9 | 18% |
+| String | 8 | 16% |
 | Linked List | 5 | 10% |
 | Binary Tree | 4 | 8% |
 | Breadth-First Search | 4 | 8% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 9 |
+| [Array](Topics/array/) | 10 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 4 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
@@ -57,12 +57,14 @@ Contains topicwise list of solved problems.
 | [Breadth-First Search](Topics/breadth-first-search/) | 4 |
 | [Counting](Topics/counting/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 4 |
+| [Design](Topics/design/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Hash Table](Topics/hash-table/) | 4 |
 | [Linked List](Topics/linked-list/) | 5 |
 | [Math](Topics/math/) | 3 |
 | [Memoization](Topics/memoization/) | 1 |
+| [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Recursion](Topics/recursion/) | 3 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sorting](Topics/sorting/) | 2 |
