@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-04T08:37:39.479Z",
+  "updatedAt": "2026-12-10T05:10:35.733Z",
   "problems": [
     {
       "frontendId": "26",
@@ -144,6 +144,26 @@
           "path": "leetCode/easy/0344-reverse-string/0344-reverse-string.js",
           "sha": "5584e7154cf85dbaeab695e7430a5aa00eb6a810",
           "lastSyncedAt": "2026-11-24T09:24:27.967Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "problemName": "0392-is-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+      "folderPath": "leetCode/easy/0392-is-subsequence/",
+      "readmePath": "leetCode/easy/0392-is-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0392-is-subsequence.js",
+          "path": "leetCode/easy/0392-is-subsequence/0392-is-subsequence.js",
+          "sha": "593a4c596157bdf822e58862ad092955727b9ee9",
+          "lastSyncedAt": "2026-12-10T05:10:35.733Z"
         }
       ]
     },
