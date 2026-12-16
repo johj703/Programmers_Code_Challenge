@@ -5,8 +5,28 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-11-21T11:50:40.789Z",
+  "updatedAt": "2026-12-16T08:59:09.333Z",
   "problems": [
+    {
+      "frontendId": "94",
+      "title": "Binary Tree Inorder Traversal",
+      "slug": "binary-tree-inorder-traversal",
+      "problemName": "0094-binary-tree-inorder-traversal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+      "folderPath": "leetCode/easy/0094-binary-tree-inorder-traversal/",
+      "readmePath": "leetCode/easy/0094-binary-tree-inorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0094-binary-tree-inorder-traversal.js",
+          "path": "leetCode/easy/0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.js",
+          "sha": "dbadc2e960598b89e04288862349be7b7fb8d655",
+          "lastSyncedAt": "2026-12-16T08:59:09.333Z"
+        }
+      ]
+    },
     {
       "frontendId": "100",
       "title": "Same Tree",
