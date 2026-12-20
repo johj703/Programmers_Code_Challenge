@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-18T10:13:34.969Z",
+  "updatedAt": "2026-12-20T09:52:46.889Z",
   "problems": [
     {
       "frontendId": "94",
@@ -124,6 +124,26 @@
           "path": "leetCode/easy/0226-invert-binary-tree/0226-invert-binary-tree.js",
           "sha": "4bd9d9fc1c5680248563371d3cdcea578c526076",
           "lastSyncedAt": "2026-11-15T09:48:16.279Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "543",
+      "title": "Diameter of Binary Tree",
+      "slug": "diameter-of-binary-tree",
+      "problemName": "0543-diameter-of-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/diameter-of-binary-tree/",
+      "folderPath": "leetCode/easy/0543-diameter-of-binary-tree/",
+      "readmePath": "leetCode/easy/0543-diameter-of-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0543-diameter-of-binary-tree.js",
+          "path": "leetCode/easy/0543-diameter-of-binary-tree/0543-diameter-of-binary-tree.js",
+          "sha": "0d3efdc841f89814a455cbef7a6af882e95dbd11",
+          "lastSyncedAt": "2026-12-20T09:52:46.889Z"
         }
       ]
     }
