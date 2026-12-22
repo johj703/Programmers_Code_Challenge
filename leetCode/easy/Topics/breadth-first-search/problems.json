@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-11-21T11:50:40.789Z",
+  "updatedAt": "2026-12-22T09:43:37.384Z",
   "problems": [
     {
       "frontendId": "100",
@@ -64,6 +64,26 @@
           "path": "leetCode/easy/0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.js",
           "sha": "104835770d712b314bcff01abf180fd9338ba2db",
           "lastSyncedAt": "2026-11-01T09:28:16.709Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "111",
+      "title": "Minimum Depth of Binary Tree",
+      "slug": "minimum-depth-of-binary-tree",
+      "problemName": "0111-minimum-depth-of-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-depth-of-binary-tree/",
+      "folderPath": "leetCode/easy/0111-minimum-depth-of-binary-tree/",
+      "readmePath": "leetCode/easy/0111-minimum-depth-of-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0111-minimum-depth-of-binary-tree.js",
+          "path": "leetCode/easy/0111-minimum-depth-of-binary-tree/0111-minimum-depth-of-binary-tree.js",
+          "sha": "96afbc3e6e9d0cfb6373febf288082483090b5a5",
+          "lastSyncedAt": "2026-12-22T09:43:37.384Z"
         }
       ]
     },
