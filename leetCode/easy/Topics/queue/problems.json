@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "queue",
+    "name": "Queue",
+    "tagId": "34"
+  },
+  "updatedAt": "2026-12-23T09:56:14.328Z",
+  "problems": [
+    {
+      "frontendId": "387",
+      "title": "First Unique Character in a String",
+      "slug": "first-unique-character-in-a-string",
+      "problemName": "0387-first-unique-character-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+      "folderPath": "leetCode/easy/0387-first-unique-character-in-a-string/",
+      "readmePath": "leetCode/easy/0387-first-unique-character-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0387-first-unique-character-in-a-string.js",
+          "path": "leetCode/easy/0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.js",
+          "sha": "a1a01d29c07d3df08ddd87e1f860e639370eafef",
+          "lastSyncedAt": "2026-12-23T09:56:14.328Z"
+        }
+      ]
+    }
+  ]
+}
