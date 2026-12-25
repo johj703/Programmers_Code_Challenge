@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-05T08:14:59.969Z",
+  "updatedAt": "2026-12-25T08:57:54.616Z",
   "problems": [
     {
       "frontendId": "67",
@@ -24,6 +24,26 @@
           "path": "leetCode/easy/0067-add-binary/0067-add-binary.js",
           "sha": "29cda3e6234a345e3d0299ce16fc573a7b81909f",
           "lastSyncedAt": "2026-12-03T07:49:13.962Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "69",
+      "title": "Sqrt(x)",
+      "slug": "sqrtx",
+      "problemName": "0069-sqrtx",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sqrtx/",
+      "folderPath": "leetCode/easy/0069-sqrtx/",
+      "readmePath": "leetCode/easy/0069-sqrtx/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0069-sqrtx.js",
+          "path": "leetCode/easy/0069-sqrtx/0069-sqrtx.js",
+          "sha": "cf3edd6145785d359fdd08546ce1bef3cfd4f115",
+          "lastSyncedAt": "2026-12-25T08:57:54.616Z"
         }
       ]
     },
