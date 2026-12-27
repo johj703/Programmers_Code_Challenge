@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-22T09:43:37.384Z",
+  "updatedAt": "2026-12-27T05:00:25.216Z",
   "problems": [
     {
       "frontendId": "94",
@@ -84,6 +84,26 @@
           "path": "leetCode/easy/0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.js",
           "sha": "104835770d712b314bcff01abf180fd9338ba2db",
           "lastSyncedAt": "2026-11-01T09:28:16.709Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "110",
+      "title": "Balanced Binary Tree",
+      "slug": "balanced-binary-tree",
+      "problemName": "0110-balanced-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/balanced-binary-tree/",
+      "folderPath": "leetCode/easy/0110-balanced-binary-tree/",
+      "readmePath": "leetCode/easy/0110-balanced-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0110-balanced-binary-tree.js",
+          "path": "leetCode/easy/0110-balanced-binary-tree/0110-balanced-binary-tree.js",
+          "sha": "27fa487b4cb32362072f7449a77a3efa90abf6b8",
+          "lastSyncedAt": "2026-12-27T05:00:25.216Z"
         }
       ]
     },
