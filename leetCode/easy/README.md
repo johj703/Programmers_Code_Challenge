@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 62 | 57 | 5 | 0 |
+| 63 | 58 | 5 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 39 days | 62 |
+| 1 days | 39 days | 63 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-06 | 1 |
 | 2026-12-07 | 1 |
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
@@ -29,17 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-25 | 1 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 11 | 18% |
+| Array | 11 | 17% |
 | String | 10 | 16% |
 | Two Pointers | 10 | 16% |
-| Binary Tree | 8 | 13% |
-| Depth-First Search | 8 | 13% |
-| Tree | 8 | 13% |
+| Binary Tree | 9 | 14% |
+| Depth-First Search | 9 | 14% |
+| Tree | 9 | 14% |
 | Breadth-First Search | 5 | 8% |
 | Dynamic Programming | 5 | 8% |
 | Hash Table | 5 | 8% |
@@ -51,13 +51,13 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [Array](Topics/array/) | 12 |
 | [Binary Search](Topics/binary-search/) | 3 |
-| [Binary Tree](Topics/binary-tree/) | 8 |
+| [Binary Tree](Topics/binary-tree/) | 9 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 5 |
 | [Counting](Topics/counting/) | 3 |
-| [Depth-First Search](Topics/depth-first-search/) | 8 |
+| [Depth-First Search](Topics/depth-first-search/) | 9 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
@@ -75,6 +75,6 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 3 |
 | [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 10 |
-| [Tree](Topics/tree/) | 8 |
+| [Tree](Topics/tree/) | 9 |
 | [Two Pointers](Topics/two-pointers/) | 10 |
 <!---LeetHub Summary End-->
