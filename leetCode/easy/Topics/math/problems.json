@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-25T08:57:54.616Z",
+  "updatedAt": "2026-12-31T10:16:01.769Z",
   "problems": [
     {
       "frontendId": "67",
@@ -64,6 +64,26 @@
           "path": "leetCode/easy/0070-climbing-stairs/0070-climbing-stairs.js",
           "sha": "a4d682e1ebb812df8e6f4a71e4dbff7f0b37eb98",
           "lastSyncedAt": "2026-10-30T10:36:10.456Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "202",
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "problemName": "0202-happy-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/happy-number/",
+      "folderPath": "leetCode/easy/0202-happy-number/",
+      "readmePath": "leetCode/easy/0202-happy-number/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0202-happy-number.js",
+          "path": "leetCode/easy/0202-happy-number/0202-happy-number.js",
+          "sha": "5218e92ff307369bd8c0e2e9e0bd63cf63a70d97",
+          "lastSyncedAt": "2026-12-31T10:16:01.769Z"
         }
       ]
     },
