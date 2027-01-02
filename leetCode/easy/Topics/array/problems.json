@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:37:09.216Z",
+  "updatedAt": "2027-01-02T13:55:21.540Z",
   "problems": [
     {
       "frontendId": "26",
@@ -244,6 +244,26 @@
           "path": "leetCode/easy/0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.js",
           "sha": "65a9525b2b1e6e8a38bce474cbd8bca8ae23b016",
           "lastSyncedAt": "2026-11-03T09:59:38.905Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "977",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "problemName": "0977-squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+      "folderPath": "leetCode/easy/0977-squares-of-a-sorted-array/",
+      "readmePath": "leetCode/easy/0977-squares-of-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0977-squares-of-a-sorted-array.js",
+          "path": "leetCode/easy/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.js",
+          "sha": "87a4e074f9e8c0b604729a529f184ba84cdf6d07",
+          "lastSyncedAt": "2027-01-02T13:55:21.540Z"
         }
       ]
     }
